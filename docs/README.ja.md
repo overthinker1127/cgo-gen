@@ -1,5 +1,7 @@
 # cgo-gen
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](../LICENSE)
+
 [English](../README.md) | [한국어](./README.ko.md) | [中文](./README.zh.md)
 
 `cgo-gen` は、C/C++ ヘッダーの保守的なサブセットを解析し、次の生成物を出力する Rust CLI です。

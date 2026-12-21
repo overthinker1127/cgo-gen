@@ -1,5 +1,7 @@
 # cgo-gen
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](../LICENSE)
+
 [English](../README.md) | [한국어](./README.ko.md) | [日本語](./README.ja.md)
 
 `cgo-gen` 是一个 Rust CLI，用于解析 C/C++ 头文件中较保守的子集，并生成：

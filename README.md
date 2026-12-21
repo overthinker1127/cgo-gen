@@ -1,5 +1,7 @@
 # cgo-gen
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 [한국어](./docs/README.ko.md) | [日本語](./docs/README.ja.md) | [中文](./docs/README.zh.md)
 
 `cgo-gen` is a Rust CLI that parses a conservative subset of C/C++ headers and generates:

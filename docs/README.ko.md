@@ -1,5 +1,7 @@
 # cgo-gen
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](../LICENSE)
+
 [English](../README.md) | [日本語](./README.ja.md) | [中文](./README.zh.md)
 
 `cgo-gen`은 보수적인 C/C++ 헤더 subset을 파싱해서 아래 산출물을 만드는 Rust CLI입니다.
