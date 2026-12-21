@@ -256,4 +256,4 @@ Native headers, sources, libraries は include paths, copied headers, `input.ldf
 
 ## License
 
-[MIT](../LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](../LICENSE)

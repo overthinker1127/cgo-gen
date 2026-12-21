@@ -256,4 +256,4 @@ Native headers, sources, libraries 仍需通过 include paths, copied headers, `
 
 ## License
 
-[MIT](../LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](../LICENSE)

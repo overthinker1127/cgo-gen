@@ -283,4 +283,4 @@ translation units before their index on both success and early error returns.
 
 ## License
 
-[MIT](./LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](./LICENSE)

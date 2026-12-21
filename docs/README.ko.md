@@ -258,4 +258,4 @@ Go build에 별도로 제공해야 합니다.
 
 ## 라이선스
 
-[MIT](../LICENSE)
+[MIT + NO CLAUDE (MITNC-1.0)](../LICENSE)
